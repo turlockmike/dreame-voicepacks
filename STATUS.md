@@ -1,8 +1,8 @@
-# alfred-voicepacks — Status
+# dreame-voicepacks — Status
 
 **Status:** ACTIVE
 
-Public GitHub repo (`turlockmike/alfred-voicepacks`) holding custom audio packs
+Public GitHub repo (`turlockmike/dreame-voicepacks`) holding custom audio packs
 for the household Dreame vacuum ("Sweeper", r9493h). `vac say TEXT` (edge-tts
 → OGG mono 16k, tar.gz'd as prompt 45) and `vac play FILE` (music, loudnorm)
 push a pack here; the robot installs it from the *public* URL (LAN URL is
